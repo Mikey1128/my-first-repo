@@ -3,5 +3,5 @@
 
 ## 里面有什么
 
-- notes：学习笔记
+- notes：学习笔记（第一天、第二天）
 - hello.py：第一个 Python 小程序
