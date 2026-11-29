@@ -1,1 +1,1 @@
-print("你好，GitHub！")
+print("你好呀，GitHub！欢迎你！")
