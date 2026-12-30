@@ -1,6 +1,6 @@
 import sys
 
-VERSION = "1.1.0"
+VERSION = "1.1.1"
 
 
 def offer_update():
@@ -24,6 +24,6 @@ if getattr(sys, "frozen", False):
     if "--updated" not in sys.argv[1:]:
         offer_update()
 
-name = input("你叫什么名字？").strip()
+name = input("你叫什么名字？").strip() or "朋友"
 print(f"你好呀，{name}！欢迎你！")
 input("按回车键退出…")
